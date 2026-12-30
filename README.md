@@ -27,6 +27,7 @@ React 18 · Vite · Usability testing
 npm install
 npm run dev        # then open the printed URL
 npm run build      # production build in dist/
+npm test           # unit tests for the scheduling logic (Node 18+)
 ```
 
 ## Credits
